@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maré Fresca | Peixes e frutos do mar</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf7ee;color:#073f40;font:16px Arial,sans-serif}
+header,main,footer{width:min(88%,1180px);margin:auto}
+header,nav,footer,.brand,.btn,.actions{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:22px 0}
+header{border-bottom:1px solid #073f4033}
+a{color:inherit;text-decoration:none;font-weight:bold;font-size:15px}
+.brand{gap:10px;font:bold 29px Georgia;letter-spacing:-1.5px}
+nav,.actions{gap:32px}
+.btn{background:#074849;color:white;padding:16px 24px;border-radius:40px;gap:10px;justify-content:center;transition:background .2s}
+.btn:hover{background:#ad401c}
+nav a:hover,.link:hover{color:#b6421a}
+.hero{display:grid;grid-template-columns:51% 46%;justify-content:space-between;align-items:center;padding:60px 0 78px}
+small{display:flex;align-items:center;gap:13px;text-transform:uppercase;letter-spacing:2.4px;font:bold 12px Arial;color:#ad401c}
+small:before{content:"";width:38px;height:2px;background:currentColor}
+h1,h2,h3{font:normal clamp(52px,7.15vw,95px)/.97 Georgia;letter-spacing:-.06em;margin:25px 0}
+em{color:#c34d23}
+p{color:#425e5b;line-height:1.6;font-size:18px;max-width:425px;margin:0 0 32px}
+.link{padding:7px 0;border-bottom:1px solid}
+figure{position:relative;margin:0}
+img{display:block;width:100%;object-fit:cover}
+figure img{aspect-ratio:1/1.05;border-radius:50% 50% 5% 5%}
+.seal{position:absolute;width:27%;left:-10%;bottom:7%;transform:rotate(-14deg)}
+#menu{padding:48px 0 64px;border-top:1px solid #073f4033}
+h2{font-size:clamp(46px,5vw,68px);margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+article img{aspect-ratio:1.45;border-radius:20px}
+h3{font-size:30px;letter-spacing:-1px;margin:22px 0 12px}
+article p{font-size:16px;margin-bottom:12px}
+footer{border-top:1px solid #073f4033;font-size:13px}
+@media(max-width:950px){
+.actions{gap:16px;flex-wrap:wrap}.btn{padding:14px 16px}nav{display:none}
+}
+@media(max-width:760px){
+.hero,.grid{grid-template-columns:1fr;gap:40px}
+.hero{padding:42px 0}.brand{font-size:22px;gap:5px}.brand svg{width:38px}
+header .btn{font-size:13px;padding:11px}header{padding:16px 0}
+h1{font-size:12.7vw;margin:20px 0}p{font-size:16px;margin-bottom:24px}
+.seal{left:-5%}figure img{aspect-ratio:1.1}
+.actions a{font-size:14px}footer{flex-direction:column;gap:12px}
+}
+</style><link rel='stylesheet' href='pedido.css'>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="fish" viewBox="0 0 64 44">
+<g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="3.3">
+<path d="M3 6 18 16Q39 -5 61 16Q39 38 18 16L3 27Z M43 6Q35 16 43 26 M6 37q6 -6 13 0t13 0 13 0 13 0"/>
+<circle cx="50" cy="15" r="1"/></g></symbol>
+<symbol id="wa" viewBox="0 0 24 24">
+<path fill="none" stroke="currentColor" stroke-width="1.8" d="M3.7 17A10 10 0 1 1 7 20.7L2 22Z"/>
+<path fill="currentColor" d="M7 7q1-2 2.3-1l1.3 3q.2.5-1.2 1.8 1.2 2.7 4.1 3.9l1.6-1.7 3 1.5q.5 3.6-3.6 3.1Q9 16 6.7 10.5 6 8.5 7 7"/></symbol>
+</svg>
+<header>
+<a class="brand" href="#"><svg width="54" height="40"><use href="#fish"/></svg>Maré Fresca</a>
+<nav><a href="#">Início</a><a href="#menu">Cardápio</a></nav>
+<button class="btn cart" onclick="openCart()">Carrinho <b id="count">0</b></button>
+</header>
+<main>
+<section class="hero">
+<div>
+<small>Peixes e frutos do mar</small>
+<h1>O sabor do mar<br><em>à sua mesa.</em></h1>
+<p>Peixes frescos, tempero da casa e aquele toque de limão. Escolha seu prato e peça pelo WhatsApp.</p>
+<div class="actions"><a class="btn" href="#menu">Ver cardápio →</a></div>
+</div>
+<figure>
+<img src="0.jpg" alt="Salmão grelhado com legumes e limão">
+<svg class="seal" viewBox="0 0 140 140" aria-hidden="true">
+<circle cx="70" cy="70" r="69" fill="#ffbc64"/>
+<circle cx="70" cy="70" r="62" fill="none" stroke="currentColor"/>
+<path id="ring" fill="none" d="M70 70m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/>
+<text fill="currentColor" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="2"><textPath href="#ring" textLength="286">MARÉ FRESCA • MARÉ FRESCA • </textPath></text>
+<use href="#fish" x="36" y="47" width="68" height="46"/></svg>
+</figure>
+</section>
+<section id="menu">
+<h2 id="title">Nosso <em>cardápio</em></h2>
+<div id="filters"></div>
+<div class="grid"></div>
+<a class="btn more" href="#menu">Ver cardápio completo →</a>
+</section>
+</main>
+<footer id="contato">Maré Fresca © 2026 · Projeto de portfólio<span>WhatsApp (00) 00000-0000</span></footer>
+<dialog aria-labelledby="cartTitle">
+<button class="close" aria-label="Fechar carrinho" onclick="basket.close()">×</button>
+<h2 id="cartTitle">Seu <em>carrinho</em></h2>
+<div id="items"></div>
+<div id="summary">
+<label for="notes">Observações</label>
+<textarea id="notes" maxlength="300" placeholder="Ex. Sem cebola, por favor."></textarea>
+<strong>Total <span id="total"></span></strong>
+<a class="btn" id="send" target="_blank" rel="noopener"><svg width="22" height="22"><use href="#wa"/></svg>Pedir pelo WhatsApp</a>
+</div>
+<a class="link" href="#menu" onclick="basket.close()">Voltar ao cardápio</a>
+</dialog>
+<script src="pedido.js"></script>
+</html>

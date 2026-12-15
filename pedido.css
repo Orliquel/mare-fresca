@@ -1,0 +1,30 @@
+button,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:none;font-size:15px;font-weight:bold}
+header{position:sticky;top:0;background:#faf7ee;z-index:2}
+.cart{padding:12px 20px}
+.cart b,.add{background:#ffbc64;color:#073f40;border-radius:50%;width:30px;height:30px;display:grid;place-items:center}
+.more{width:fit-content;margin:38px auto 0}
+.full .more,.full .hero{display:none}
+.full #menu{border:0}
+#filters{display:flex;gap:8px;flex-wrap:wrap}
+#filters:not(:empty){margin-bottom:32px}
+#filters button,.step button{border:1px solid #073f4044;padding:10px 16px;border-radius:32px}
+#filters [aria-pressed=true],.step button:hover{background:#074849;color:white}
+article{display:flex;flex-direction:column;padding-bottom:20px;border-bottom:1px solid #073f4022}
+.buy,strong,.row,.step{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.buy{margin-top:auto;font-size:19px}
+.buy button{display:flex;align-items:center;gap:8px;padding:5px 0}
+.add{font-size:22px;font-weight:400}
+.buy button:hover .add{background:#074849;color:white}
+dialog{color:inherit;background:#faf7ee;border:none;border-radius:24px;padding:32px;width:min(94%,500px)}
+dialog::backdrop{background:#00282bbb}
+dialog h2{font-size:40px;margin:0 0 24px}
+.close{float:right;font-size:30px}
+.row{padding:16px 0;border-top:1px solid #073f4033;flex-wrap:wrap}
+.row span{display:block;margin-top:6px}
+.step button{padding:0;width:36px;height:36px;font-size:20px}
+textarea{display:block;width:100%;border-radius:10px;border:1px solid #073f4044;padding:10px;margin-top:8px;resize:vertical}
+label{display:block;margin-top:15px}
+strong{font-size:22px;margin:22px 0}
+dialog .link{display:block;width:fit-content;margin:16px auto 0}
+@media(max-width:760px){dialog{padding:20px}dialog h2{font-size:32px}.cart{gap:5px;padding:8px 10px}.cart b{width:24px;height:24px}#filters button{padding:9px 12px}}
