@@ -2,6 +2,12 @@
 <html lang="pt-BR">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore o cardápio da Maré Fresca, filtre pratos e monte um pedido para o WhatsApp. Demonstração de front-end com HTML, CSS e JavaScript.">
+<meta property="og:title" content="Maré Fresca | Cardápio digital interativo">
+<meta property="og:description" content="Projeto de portfólio com filtros, carrinho persistente e resumo do pedido para WhatsApp.">
+<meta property="og:image" content="https://orliquel.github.io/mare-fresca/preview.jpg">
+<meta property="og:url" content="https://orliquel.github.io/mare-fresca/">
+<meta property="og:type" content="website">
 <title>Maré Fresca | Peixes e frutos do mar</title>
 <style>
 *{box-sizing:border-box}
@@ -94,6 +100,7 @@ h1{font-size:12.7vw;margin:20px 0}p{font-size:16px;margin-bottom:24px}
 <label for="notes">Observações</label>
 <textarea id="notes" maxlength="300" placeholder="Ex. Sem cebola, por favor."></textarea>
 <strong>Total <span id="total"></span></strong>
+<p style="font-size:14px;margin-bottom:12px">Demonstração com número fictício. O botão prepara a mensagem, mas o restaurante não recebe pedidos.</p>
 <a class="btn" id="send" target="_blank" rel="noopener"><svg width="22" height="22"><use href="#wa"/></svg>Pedir pelo WhatsApp</a>
 </div>
 <a class="link" href="#menu" onclick="basket.close()">Voltar ao cardápio</a>
